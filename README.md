@@ -26,6 +26,8 @@ sends nothing anywhere.
 It is meant for homes, schools, libraries and organisations where internet
 access is slow, expensive or unavailable. It runs on a single computer, or on
 a server that a whole school or office can reach from any web browser.
+Phones, tablets and Chromebooks cannot run it themselves but can use it
+from a server; this was checked in Chrome on Android and Safari on iOS.
 
 ## Install
 
