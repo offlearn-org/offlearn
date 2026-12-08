@@ -44,7 +44,7 @@ Wait about a minute, then open http://localhost:8800 and choose your country.
 | | |
 |---|---|
 | Operating system | Windows 10 or 11 (64-bit), macOS (Apple silicon or Intel), or a 64-bit Linux server (x86 or ARM) |
-| Memory | 8 GB |
+| Memory | 8 GB in the computer; OffLearn itself uses about 3 GB of it |
 | Disk space | About 18 GB |
 | Download | About 6 GB, once |
 
