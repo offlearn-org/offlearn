@@ -5,8 +5,9 @@ Website: **[offlearn.org](https://offlearn.org)**
 
 OffLearn answers questions from a library kept on the machine itself and shows
 the passages each answer came from. If the library has nothing relevant, it
-says so. Once installed, it needs no internet connection, has no accounts and
-sends nothing anywhere.
+says so. Phones, tablets and Chromebooks can use it through a web browser,
+from a computer or server running it. Once installed, it needs no internet
+connection, has no accounts and sends nothing anywhere.
 
 ## What's included
 
